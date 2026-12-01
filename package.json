@@ -67,5 +67,5 @@
     "vitest": "^5.0.5",
     "zod": "^4.6.7"
   },
-  "packageManager": "pnpm@10.28.0"
+  "packageManager": "pnpm@10.34.9"
 }
